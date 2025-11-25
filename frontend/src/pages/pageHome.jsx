@@ -24,7 +24,7 @@ export function Home() {
           justify-center 
           m-10
           ">
-          <img src="./src/images/FiMa_invertido.png" alt="FiMaInvertido"/>
+          <img src="./frontend/src/images/FiMa_invertido.png" alt="FiMaInvertido"/>
         </div>
         <DivisionBar/>
         <div class="
@@ -40,7 +40,7 @@ export function Home() {
         </div>
         <DivisionBar/>
         <ArticlePopup
-          imageurl = '/unconvergingGaussians.png'
+          imageurl = "./frontend/src/images/unconvergingGaussians.png"
           author = "Bruno Barros"
           title = "Introdução à Teoria de Distribuições"
           subject = "Análise"

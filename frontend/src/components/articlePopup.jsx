@@ -29,7 +29,7 @@ export function ArticlePopup ({ imageurl, subject, title, author, date, synopsis
         ">
         <div style={{ backgroundImage: `url(${imageurl})`}} className="
           h-50 
-          w-128
+          w-lg
           bg-cover 
           bg-center 
           "/>

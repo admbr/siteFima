@@ -19,7 +19,7 @@ export function NavigationBar ({isHome}){
         ">
         {!isHome ? (
           <Link to="/">
-            <img src="./src/images/FiMaInvertidoInLineLogo.png" 
+            <img src="./frontend/src/images/FiMaInvertidoInLineLogo.png" 
               alt="CamelFiMa" 
               className="h-10 w-50"
             />
@@ -36,7 +36,7 @@ export function NavigationBar ({isHome}){
         ">
         <div className="
           flex
-          jutify-evenly
+          justify-evenly
           items-center
           w-full
           ">
